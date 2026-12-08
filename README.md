@@ -17,7 +17,7 @@
 
 <img align="right" width="320" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="coding gif"/>
 
-- 🎓 B.Tech in **Computer Science and Engineering** @ VIT Bhopal University (CGPA: **8.45**)
+- 🎓 B.Tech in **Computer Science and Engineering** @ VIT Bhopal University (CGPA: **8.56**)
 - 💡 Strong foundation in **Java, DSA, OOP, DBMS, and Computer Networking**
 - ☁️ **AWS Certified Cloud Practitioner**
 - 🤖 Focused on **Machine Learning** and building intelligent, data-driven solutions
